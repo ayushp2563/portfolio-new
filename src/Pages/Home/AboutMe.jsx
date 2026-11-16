@@ -26,24 +26,24 @@ export default function AboutMe() {
 
   const skills = [
     {
-      icon: Brain,
-      title: "Generative AI & LLMs",
-      description: "Orchestrating large language models, agentic workflows, and RAG architectures."
+      icon: Code2,
+      title: "Full Stack Development",
+      description: "Building responsive, reliable web applications with React, TypeScript, Node.js, and PostgreSQL."
     },
     {
-      icon: Code2,
-      title: "Full Stack Engineering",
-      description: "Building fast, dynamic, and state-managed frontend and backend ecosystems."
+      icon: Brain,
+      title: "AI Feature Integration",
+      description: "Implementing practical AI capabilities like chat interfaces, document querying, and recommendation systems."
     },
     {
       icon: Database,
-      title: "Deep Learning & MLOps",
-      description: "Training neural models, engineering data layers, and creating scalable AI microservices."
+      title: "Databases & Schemas",
+      description: "Designing structured relational schemas, migrations, row-level security, and Prisma queries."
     },
     {
       icon: Sparkles,
-      title: "Creative UI/UX Design",
-      description: "Designing sleek transitions, micro-animations, and visually stunning digital assets."
+      title: "Testing & Code Quality",
+      description: "Writing Vitest unit tests, enforcing Zod schema validation, and containerizing locally with Docker Compose."
     }
   ];
 
@@ -65,11 +65,11 @@ export default function AboutMe() {
           <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-tr from-primary/20 to-transparent" />
         </div>
 
-        {/* Experience Highlight */}
-        <div className="absolute -bottom-6 -right-6 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md p-5 rounded-[1.75rem] border border-white/50 dark:border-zinc-800/50 shadow-xl max-w-[150px] transition-transform duration-300 hover:scale-105">
+        {/* Education Highlight */}
+        <div className="absolute -bottom-6 -right-6 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md p-4 rounded-[1.75rem] border border-white/50 dark:border-zinc-800/50 shadow-xl max-w-[170px] transition-transform duration-300 hover:scale-105">
           <div className="text-center">
-            <div className="text-3xl font-extrabold text-primary leading-none mb-1">3+</div>
-            <div className="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-zinc-400">Years of Experience</div>
+            <div className="text-2xl font-extrabold text-primary leading-none mb-1">MSc</div>
+            <div className="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-zinc-400">Laurentian University, 2026</div>
           </div>
         </div>
       </div>
@@ -84,11 +84,7 @@ export default function AboutMe() {
             Transforming Ideas into Intelligent Solutions
           </h1>
           <p className="text-base md:text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-            I'm a Full Stack AI Engineer specializing in building intelligent conversational agents, 
-            enterprise-grade machine learning pipelines, and native macOS utilities. 
-            My work centers on turning complex algorithmic logic into seamless, high-performance software, 
-            as demonstrated by systems like the Canada PR Chatbot, the Enterprise AI framework, and 
-            the native macOS calendar alarms app Prelude.
+            I'm a full-stack developer based in Sudbury, Ontario. I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
           </p>
         </div>
 
@@ -100,18 +96,18 @@ export default function AboutMe() {
         </div>
 
         {/* Statistics */}
-        <div className="flex flex-wrap gap-6 mt-4">
-          <div className="bg-white/30 dark:bg-zinc-900/20 px-4 py-2.5 rounded-xl border border-white/40 dark:border-zinc-800/40 shadow-sm transition-transform duration-300 hover:scale-105">
-            <div className="text-2xl font-extrabold text-primary">30%</div>
-            <div className="text-[9px] font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">Latency Reduction</div>
+        <div className="flex flex-wrap gap-4 mt-4">
+          <div className="bg-white/40 dark:bg-zinc-900/30 px-5 py-3 rounded-2xl border border-white/50 dark:border-zinc-800/50 shadow-sm transition-transform duration-300 hover:scale-105">
+            <div className="text-2xl font-extrabold text-primary">4</div>
+            <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-zinc-300">Dev Roles & Internships</div>
           </div>
-          <div className="bg-white/30 dark:bg-zinc-900/20 px-4 py-2.5 rounded-xl border border-white/40 dark:border-zinc-800/40 shadow-sm transition-transform duration-300 hover:scale-105">
-            <div className="text-2xl font-extrabold text-primary">85%</div>
-            <div className="text-[9px] font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">Time Savings</div>
+          <div className="bg-white/40 dark:bg-zinc-900/30 px-5 py-3 rounded-2xl border border-white/50 dark:border-zinc-800/50 shadow-sm transition-transform duration-300 hover:scale-105">
+            <div className="text-2xl font-extrabold text-primary">3</div>
+            <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-zinc-300">Shipped Projects</div>
           </div>
-          <div className="bg-white/30 dark:bg-zinc-900/20 px-4 py-2.5 rounded-xl border border-white/40 dark:border-zinc-800/40 shadow-sm transition-transform duration-300 hover:scale-105">
-            <div className="text-2xl font-extrabold text-primary">98%</div>
-            <div className="text-[9px] font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">RAG Accuracy</div>
+          <div className="bg-white/40 dark:bg-zinc-900/30 px-5 py-3 rounded-2xl border border-white/50 dark:border-zinc-800/50 shadow-sm transition-transform duration-300 hover:scale-105">
+            <div className="text-2xl font-extrabold text-primary">MSc</div>
+            <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-zinc-300">Laurentian, 2026</div>
           </div>
         </div>
       </div>

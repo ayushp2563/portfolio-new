@@ -3,40 +3,6 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { ArrowUpRight, Github, Linkedin, Twitter } from 'lucide-react';
 import { Card, CardContent } from '../../components/ui/card';
 
-const TypeWriter = ({ words, speed = 100 }) => {
-  const [currentWordIndex, setCurrentWordIndex] = useState(0);
-  const [currentText, setCurrentText] = useState('');
-  const [isDeleting, setIsDeleting] = useState(false);
-
-  useEffect(() => {
-    const word = words[currentWordIndex];
-
-    const timeout = setTimeout(() => {
-      if (!isDeleting) {
-        setCurrentText(word.substring(0, currentText.length + 1));
-        if (currentText.length === word.length) {
-          setTimeout(() => setIsDeleting(true), 1500);
-        }
-      } else {
-        setCurrentText(word.substring(0, currentText.length - 1));
-        if (currentText.length === 0) {
-          setIsDeleting(false);
-          setCurrentWordIndex((prev) => (prev + 1) % words.length);
-        }
-      }
-    }, isDeleting ? speed / 2 : speed);
-
-    return () => clearTimeout(timeout);
-  }, [currentText, isDeleting, currentWordIndex, words, speed]);
-
-  return (
-    <span className="font-mono">
-      {currentText}
-      <span className="animate-blink">|</span>
-    </span>
-  );
-};
-
 const TechBadge = ({ children }) => (
   <span className="px-3.5 py-1.5 text-xs font-semibold rounded-[1rem] bg-slate-50 dark:bg-zinc-900 border border-slate-200/60 dark:border-zinc-800 text-slate-600 dark:text-zinc-400 transition-colors duration-300 hover:border-primary/30 hover:text-primary">
     {children}
@@ -45,14 +11,14 @@ const TechBadge = ({ children }) => (
 
 const EarthGlobe = () => {
   const skills = [
-    { name: 'Next.js', category: 'Frontend', level: 'Advanced' },
-    { name: 'Python', category: 'Backend/AI', level: 'Expert' },
-    { name: 'LangChain', category: 'AI/LLM', level: 'Expert' },
-    { name: 'OpenAI API', category: 'AI/LLM', level: 'Advanced' },
-    { name: 'FastAPI', category: 'Backend', level: 'Advanced' },
-    { name: 'PyTorch', category: 'AI/ML', level: 'Intermediate' },
-    { name: 'Docker', category: 'DevOps', level: 'Advanced' },
-    { name: 'Tailwind CSS', category: 'Frontend', level: 'Expert' }
+    { name: 'React', category: 'Frontend', level: 'Proficient' },
+    { name: 'TypeScript', category: 'Language', level: 'Proficient' },
+    { name: 'Node.js', category: 'Backend', level: 'Proficient' },
+    { name: 'PostgreSQL', category: 'Database', level: 'Proficient' },
+    { name: 'Python', category: 'Backend/AI', level: 'Proficient' },
+    { name: 'Prisma', category: 'ORM', level: 'Proficient' },
+    { name: 'Docker', category: 'Tooling', level: 'Familiar' },
+    { name: 'Tailwind CSS', category: 'Frontend', level: 'Proficient' }
   ];
 
   const [rotation, setRotation] = useState(0);
@@ -154,39 +120,30 @@ const EarthGlobe = () => {
 };
 
 const HeroSection = () => {
-  const roles = [
-    "AI Agent Systems Engineer",
-    "Full Stack Developer",
-    "Generative AI Specialist",
-    "Creative Frontend Engineer"
-  ];
-
   return (
     <section className="relative min-h-[calc(100vh-80px)] w-full flex items-center justify-center px-4 py-8 md:py-0 overflow-hidden " id="HeroSection">
       <div className="container mx-auto">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Column - Content */}
           <div className="space-y-6 md:space-y-8 text-center lg:text-left">
-            <div className="space-y-4">
-              <h2 className="text-lg md:text-xl font-medium text-primary">Welcome to my digital space</h2>
-              <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-foreground">
-                Hey, I'm <span className="text-primary">Ayush Prajapati</span>
+            <div className="space-y-3">
+              <h2 className="text-xs md:text-sm font-semibold tracking-widest text-primary uppercase">Full-Stack Developer</h2>
+              <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground tracking-tight leading-tight">
+                Hi, I’m <span className="text-primary">Ayush Prajapati</span>, a full-stack developer based in Sudbury, Ontario.
               </h1>
-              <div className="text-xl md:text-2xl lg:text-3xl font-semibold text-muted-foreground">
-                <TypeWriter words={roles} />
-              </div>
             </div>
 
-            <p className="text-base md:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Full Stack AI Engineer specializing in scaling high-performance generative AI pipelines, optimizing RAG architectures for 30% latency reduction, and designing systems benchmarked to handle high-concurrency request loads.
+            <p className="text-base md:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
             </p>
 
-            <div className="flex flex-wrap gap-3 justify-center lg:justify-start ">
-              <TechBadge className="dark:text-white">Python</TechBadge>
-              <TechBadge className="dark:text-white">Next.js</TechBadge>
-              <TechBadge className="dark:text-white">Generative AI</TechBadge>
-              <TechBadge className="dark:text-white">LangChain</TechBadge>
-              <TechBadge className="dark:text-white">Docker</TechBadge>
+            <div className="flex flex-wrap gap-2.5 justify-center lg:justify-start">
+              <TechBadge>React</TechBadge>
+              <TechBadge>TypeScript</TechBadge>
+              <TechBadge>Node.js</TechBadge>
+              <TechBadge>PostgreSQL</TechBadge>
+              <TechBadge>Python</TechBadge>
+              <TechBadge>Docker</TechBadge>
             </div>
 
             <div className="flex flex-wrap gap-4 justify-center lg:justify-start">

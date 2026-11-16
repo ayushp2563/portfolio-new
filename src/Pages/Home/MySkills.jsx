@@ -7,11 +7,11 @@ import "aos/dist/aos.css"
 import { Code, Brain, Database, Cloud, Server, Globe, Lock, Zap } from "lucide-react"
 
 const iconMap = {
-  "Agentic AI & LLMs": Brain,
-  "Enterprise Machine Learning": Database,
-  "Creative Frontend Engineering": Globe,
-  "Robust Backend Systems": Server,
-  "Modern DevOps & Cloud": Cloud,
+  "Frontend Development": Globe,
+  "Backend & APIs": Server,
+  "Databases & ORMs": Database,
+  "AI & LLM Integration": Brain,
+  "Tooling & Deployment": Cloud,
 }
 
 export default function MySkills() {

@@ -1,88 +1,88 @@
 {
   "skills": [
     {
-      "title": "Agentic AI & LLMs",
-      "description": "Developing intelligent conversational chatbots, multi-agent frameworks, and generative AI pipelines using state-of-the-art vector stores and LLM systems.",
-      "technologies": ["LangChain", "OpenAI API", "Vector Databases", "Generative AI", "Streamlit"]
+      "title": "Frontend Development",
+      "description": "Building responsive, user-friendly, and accessible interfaces with modern component architectures.",
+      "technologies": ["React", "TypeScript", "Vite", "Next.js", "Tailwind CSS", "HTML/CSS"]
     },
     {
-      "title": "Enterprise Machine Learning",
-      "description": "Training, tuning, validating, and serving robust neural network and machine learning models under enterprise conditions.",
-      "technologies": ["Python", "FastAPI", "PyTorch", "NumPy", "Pandas", "Scikit-Learn"]
+      "title": "Backend & APIs",
+      "description": "Building reliable REST APIs, server-side business logic, and request validation pipelines.",
+      "technologies": ["Node.js", "Express.js", "TypeScript", "Python", "FastAPI", "Zod"]
     },
     {
-      "title": "Creative Frontend Engineering",
-      "description": "Engineering fluid, visually stunning, high-performance web layouts with smooth animations, layouts, responsiveness, and micro-interactions.",
-      "technologies": ["React JS", "Next JS", "Framer Motion", "Tailwind CSS", "AOS"]
+      "title": "Databases & ORMs",
+      "description": "Designing relational schemas, migrations, row-level security policies, and queries.",
+      "technologies": ["PostgreSQL", "Prisma", "Supabase", "SQL"]
     },
     {
-      "title": "Robust Backend Systems",
-      "description": "Architecting secure, scalable RESTful microservices and modern cloud databases with real-time sync capabilities.",
-      "technologies": ["Node.js", "Express.js", "Supabase", "PostgreSQL", "Neon DB"]
+      "title": "AI & LLM Integration",
+      "description": "Adding chat interfaces, document retrieval, and prompt pipelines to web applications.",
+      "technologies": ["Groq", "Llama Models", "LangChain", "OpenAI API", "Streamlit"]
     },
     {
-      "title": "Modern DevOps & Cloud",
-      "description": "Automating deployment workflows, managing cloud infrastructure containerization, and scaling services smoothly.",
-      "technologies": ["Docker", "AWS", "Vercel", "Git & GitHub", "CI/CD"]
+      "title": "Tooling & Deployment",
+      "description": "Containerizing local development environments and deploying production web applications.",
+      "technologies": ["Docker", "Docker Compose", "Vercel", "Git & GitHub", "Vitest"]
     }
   ],
   "portfolio": [
     {
       "id": "1",
-      "src": "./img/salarytracker.png",
-      "title": "Salary Tracker",
-      "description": "A high-performance financial tracking system handling real-time data syncs. Optimizes database queries to fetch earning histories under 150ms for thousands of records.",
-      "githubUrl": "https://github.com/ayushp2563/salary-tracker",
-      "liveUrl": "https://salarytracker.vercel.app/",
-      "tags": ["React JS", "Tailwind CSS", "Supabase"],
-      "category": "Web Apps"
+      "src": "./img/canadaprmodel.png",
+      "title": "Canada PR Chatbot",
+      "description": "A chat app that answers questions about Canadian immigration. React (Vite) frontend, a TypeScript/Express API, and PostgreSQL through Prisma, using Llama models hosted on Groq. It has Zod request validation, retries with exponential backoff, a health endpoint and Vitest tests for the parsers, and it runs locally with Docker Compose.",
+      "githubUrl": "https://github.com/ayushp2563/canadapr",
+      "tags": ["React (Vite)", "TypeScript", "Express", "PostgreSQL", "Prisma", "Groq (Llama)", "Zod", "Vitest", "Docker Compose"],
+      "category": "AI & Agents"
     },
     {
       "id": "2",
-      "src": "./img/onetaplink.png",
-      "title": "One Tap Link",
-      "description": "A microservices-based social linking platform engineered with Next.js and Supabase, benchmarked to support high-concurrency link routing with a 99.9% uptime architecture.",
-      "githubUrl": "https://github.com/ayushp2563/pdims",
-      "liveUrl": "https://onetaplink.vercel.app/",
-      "tags": ["Next JS", "Shadcn", "Supabase"],
+      "src": "./img/salarytracker.png",
+      "title": "Salary Tracker",
+      "description": "An earnings and expense dashboard built with React, Supabase and PostgreSQL. I planned the work and used an AI coding agent to build it across six pull requests, then reviewed and tested every change, including the expenses-table migration with row-level security.",
+      "githubUrl": "https://github.com/ayushp2563/salary-tracker",
+      "liveUrl": "https://salarytracker.vercel.app/",
+      "tags": ["React", "Supabase", "PostgreSQL", "Row-Level Security", "Tailwind CSS"],
       "category": "Web Apps"
     },
     {
       "id": "3",
-      "src": "./img/jobapplicationgenerator.png",
-      "title": "Job Application Generator",
-      "description": "Generative AI engine utilizing semantic prompt engineering to synthesize custom resumes. Reduces document drafting time by 85% through parallel LLM pipeline processing.",
-      "githubUrl": "https://github.com/ayushp2563/job-application-generator",
-      "liveUrl": "https://job-application-generator.streamlit.app/",
-      "tags": ["Python", "Neon DB", "Streamlit", "Langchain", "Groq Cloud"],
-      "category": "AI & Agents"
+      "src": "./img/onetaplink.png",
+      "title": "One Tap Link",
+      "description": "A link-management app built with React, Vite and TypeScript, with Supabase for auth and Postgres, per-user storage policies, and deployment on Vercel.",
+      "githubUrl": "https://github.com/ayushp2563/pdims",
+      "liveUrl": "https://onetaplink.vercel.app/",
+      "tags": ["React", "Vite", "TypeScript", "Supabase", "PostgreSQL", "Vercel"],
+      "category": "Web Apps"
     },
     {
       "id": "4",
-      "src": "./img/canadaprmodel.png",
-      "title": "Canada PR Chatbot",
-      "description": "An agentic conversational AI assisting immigration queries. Implements a semantic RAG pipeline over 500+ pages of IRCC policies, reducing query latency by 40% with 98% accuracy.",
-      "githubUrl": "https://github.com/ayushp2563/canadapr",
-      "tags": ["TypeScript", "Next JS", "LangChain", "OpenAI API", "Tailwind CSS"],
+      "src": "./img/jobapplicationgenerator.png",
+      "title": "Job Application Generator",
+      "description": "A Streamlit app that uses LangChain and Groq to draft resumes tailored to a job posting.",
+      "githubUrl": "https://github.com/ayushp2563/job-application-generator",
+      "liveUrl": "https://job-application-generator.streamlit.app/",
+      "tags": ["Python", "Streamlit", "LangChain", "Groq", "PostgreSQL"],
       "category": "AI & Agents"
     },
     {
       "id": "5",
-      "src": "./img/enterprise-ai.png",
-      "title": "Enterprise AI",
-      "description": "A dockerized enterprise machine learning platform that automates high-volume business workflows, scaling PyTorch ingestion pipelines to reduce processing latency by 30%.",
-      "githubUrl": "https://github.com/ayushp2563/enterprise_ai",
-      "tags": ["Python", "FastAPI", "React JS", "PyTorch", "Docker"],
-      "category": "AI & Agents"
-    },
-    {
-      "id": "6",
       "src": "./img/prelude.png",
       "title": "Prelude",
-      "description": "A native macOS menu bar app that fetches calendar meetings and plays custom alarms before they start. Optimizes calendar threads via EventKit, achieving a 0.05% CPU overhead.",
+      "description": "A native macOS menu bar app that fetches calendar meetings and plays custom alarms before they start. Features time-based alarm scheduling triggers and seamless calendar syncing.",
       "githubUrl": "https://github.com/ayushp2563/prelude",
       "tags": ["Swift", "SwiftUI", "EventKit", "macOS SDK", "UserNotifications"],
       "category": "macOS Apps"
+    },
+    {
+      "id": "6",
+      "src": "./img/enterprise-ai.png",
+      "title": "Enterprise AI",
+      "description": "A machine learning platform exploring workflow automation and business intelligence modeling built with Python, FastAPI, React, and PyTorch.",
+      "githubUrl": "https://github.com/ayushp2563/enterprise_ai",
+      "tags": ["Python", "FastAPI", "React", "PyTorch", "Docker"],
+      "category": "AI & Agents"
     }
   ]
 }
