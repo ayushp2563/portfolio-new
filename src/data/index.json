@@ -47,6 +47,15 @@
       "category": "Web Apps"
     },
     {
+      "id": "7",
+      "src": "./img/package-tool.png",
+      "title": "Package Tool",
+      "description": "A local dashboard that scans npm and Composer lockfiles across many Node and PHP projects, queries the OSV vulnerability database, and highlights packages that need updates. Built with Next.js (App Router), TypeScript, Tailwind, and shadcn/ui, with Vitest integration tests and a CLI for CI.",
+      "githubUrl": "https://github.com/ayushp2563/package-tool",
+      "tags": ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "OSV", "Vitest"],
+      "category": "Web Apps"
+    },
+    {
       "id": "3",
       "src": "./img/onetaplink.png",
       "title": "One Tap Link",

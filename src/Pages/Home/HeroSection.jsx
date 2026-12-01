@@ -129,7 +129,7 @@ const HeroSection = () => {
             <div className="space-y-3">
               <h2 className="text-xs md:text-sm font-semibold tracking-widest text-primary uppercase">Full-Stack Developer</h2>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground tracking-tight leading-tight">
-                Hi, I’m <span className="text-primary">Ayush Prajapati</span>, a full-stack developer based in Sudbury, Ontario.
+                Hi, I’m <span className="text-primary">Ayush Prajapati</span>, a full-stack developer.
               </h1>
             </div>
 
