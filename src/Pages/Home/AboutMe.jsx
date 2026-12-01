@@ -84,7 +84,7 @@ export default function AboutMe() {
             Transforming Ideas into Intelligent Solutions
           </h1>
           <p className="text-base md:text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-            I'm a full-stack developer based in Sudbury, Ontario. I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
+            I'm a full-stack developer. I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
           </p>
         </div>
 
