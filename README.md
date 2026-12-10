@@ -1,6 +1,6 @@
 # Ayush Prajapati - Personal Portfolio
 
-Welcome to the repository of my personal portfolio website. Visit the live site at [prajapatiayush.in](https://prajapatiayush.in).
+Welcome to the repository of my personal portfolio website. Visit the live site at [https://prajapatiayush.in](https://prajapatiayush.in).
 
 ## Overview
 
@@ -9,7 +9,7 @@ This portfolio showcases my skills, projects, and professional experience as a d
 ## Features
 
 - **Professional Introduction**: Learn about my background, skills, and career journey
-- **Project Showcase**: Detailed presentations of my key projects with descriptions, technologies used, and live demos
+- **Project Showcase**: Project cards with a description, technologies, and a code link. A card includes a live demo when that project has one.
 - **Skills & Technologies**: Visual representation of my technical expertise
 - **Resume**: Access to my professional resume
 - **Contact Information**: Multiple ways to connect with me
@@ -22,6 +22,8 @@ This portfolio is built using:
 - Deployment: Vercel
 
 ## Local Development
+
+Node.js 26.12.1 or newer is required (`engines` in package.json, pinned in `.nvmrc`).
 
 To run this project locally:
 
@@ -39,15 +41,11 @@ npm install
 npm run dev
 ```
 
-The site will be available at `localhost:5173`.
+The site will be available at `http://localhost:5173`.
 
 ## Contact
 
 Feel free to reach out to me through:
 - Email: ayushprajapati2563@gmail.com
-- LinkedIn: [https://www.linkedin.com/in/ayush-p-prajapati/]
-- GitHub: [https://github.com/ayushp2563]
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+- LinkedIn: https://www.linkedin.com/in/ayush-p-prajapati/
+- GitHub: https://github.com/ayushp2563
