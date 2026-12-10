@@ -84,7 +84,7 @@ export default function AboutMe() {
             Transforming Ideas into Intelligent Solutions
           </h1>
           <p className="text-base md:text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-            I'm a full-stack developer. I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
+            I'm a full-stack developer. I build web apps with React, TypeScript, Node.js and PostgreSQL, and AI features such as chat, document Q&A and recommendations in personal projects and an internship. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
           </p>
         </div>
 
@@ -103,7 +103,7 @@ export default function AboutMe() {
           </div>
           <div className="bg-white/40 dark:bg-zinc-900/30 px-5 py-3 rounded-2xl border border-white/50 dark:border-zinc-800/50 shadow-sm transition-transform duration-300 hover:scale-105">
             <div className="text-2xl font-extrabold text-primary">3</div>
-            <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-zinc-300">Shipped Projects</div>
+            <div className="text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-zinc-300">Live Demos</div>
           </div>
           <div className="bg-white/40 dark:bg-zinc-900/30 px-5 py-3 rounded-2xl border border-white/50 dark:border-zinc-800/50 shadow-sm transition-transform duration-300 hover:scale-105">
             <div className="text-2xl font-extrabold text-primary">MSc</div>

@@ -2,7 +2,7 @@
   "skills": [
     {
       "title": "Frontend Development",
-      "description": "Building responsive, user-friendly, and accessible interfaces with modern component architectures.",
+      "description": "Building responsive, user-friendly interfaces with modern component architectures.",
       "technologies": ["React", "TypeScript", "Vite", "Next.js", "Tailwind CSS", "HTML/CSS"]
     },
     {
@@ -18,11 +18,11 @@
     {
       "title": "AI & LLM Integration",
       "description": "Adding chat interfaces, document retrieval, and prompt pipelines to web applications.",
-      "technologies": ["Groq", "Llama Models", "LangChain", "OpenAI API", "Streamlit"]
+      "technologies": ["Groq", "Llama Models", "LangChain", "SentenceTransformers", "pgvector", "Streamlit"]
     },
     {
       "title": "Tooling & Deployment",
-      "description": "Containerizing local development environments and deploying production web applications.",
+      "description": "Containerizing local development environments with Docker Compose and deploying web apps to Vercel.",
       "technologies": ["Docker", "Docker Compose", "Vercel", "Git & GitHub", "Vitest"]
     }
   ],
@@ -50,7 +50,7 @@
       "id": "7",
       "src": "./img/package-tool.png",
       "title": "Package Tool",
-      "description": "A local dashboard that scans npm and Composer lockfiles across many Node and PHP projects, queries the OSV vulnerability database, and highlights packages that need updates. Built with Next.js (App Router), TypeScript, Tailwind, and shadcn/ui, with Vitest integration tests and a CLI for CI.",
+      "description": "A local dashboard that scans npm and Composer lockfiles across many Node and PHP projects, queries the OSV vulnerability database, and highlights packages that need updates. Built with Next.js (App Router), TypeScript, Tailwind, and shadcn/ui, with Vitest integration tests and a command line interface for scripted scans.",
       "githubUrl": "https://github.com/ayushp2563/package-tool",
       "tags": ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "OSV", "Vitest"],
       "category": "Web Apps"
@@ -69,28 +69,28 @@
       "id": "4",
       "src": "./img/jobapplicationgenerator.png",
       "title": "Job Application Generator",
-      "description": "A Streamlit app that uses LangChain and Groq to draft resumes tailored to a job posting.",
+      "description": "A Streamlit app that uses LangChain and Groq's LLaMA-3 model to draft tailored resumes and cover letters from a job posting URL.",
       "githubUrl": "https://github.com/ayushp2563/job-application-generator",
       "liveUrl": "https://job-application-generator.streamlit.app/",
-      "tags": ["Python", "Streamlit", "LangChain", "Groq", "PostgreSQL"],
+      "tags": ["Python", "Streamlit", "LangChain", "Groq", "SQLAlchemy"],
       "category": "AI & Agents"
     },
     {
       "id": "5",
       "src": "./img/prelude.png",
       "title": "Prelude",
-      "description": "A native macOS menu bar app that fetches calendar meetings and plays custom alarms before they start. Features time-based alarm scheduling triggers and seamless calendar syncing.",
+      "description": "A native macOS menu bar app written in Swift. It reads your calendar with EventKit, shows a countdown to your next meeting and plays a sound you choose a few minutes before it starts.",
       "githubUrl": "https://github.com/ayushp2563/prelude",
-      "tags": ["Swift", "SwiftUI", "EventKit", "macOS SDK", "UserNotifications"],
+      "tags": ["Swift", "EventKit", "AVFoundation", "WKWebView", "macOS"],
       "category": "macOS Apps"
     },
     {
       "id": "6",
       "src": "./img/enterprise-ai.png",
       "title": "Enterprise AI",
-      "description": "A machine learning platform exploring workflow automation and business intelligence modeling built with Python, FastAPI, React, and PyTorch.",
+      "description": "A document Q&A platform built with Python and FastAPI. It splits documents into chunks with LangChain, creates SentenceTransformers embeddings stored in PostgreSQL with pgvector, and returns answers with source citations. JWT login provides role-based access. Personal project that runs locally with Docker Compose.",
       "githubUrl": "https://github.com/ayushp2563/enterprise_ai",
-      "tags": ["Python", "FastAPI", "React", "PyTorch", "Docker"],
+      "tags": ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "SentenceTransformers", "Docker Compose"],
       "category": "AI & Agents"
     }
   ]
