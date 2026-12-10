@@ -127,14 +127,14 @@ const HeroSection = () => {
           {/* Left Column - Content */}
           <div className="space-y-6 md:space-y-8 text-center lg:text-left">
             <div className="space-y-3">
-              <h2 className="text-xs md:text-sm font-semibold tracking-widest text-primary uppercase">Full-Stack Developer</h2>
+              <h2 className="text-xs md:text-sm font-semibold tracking-widest text-primary uppercase">Software Developer · AI/ML · Full Stack</h2>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground tracking-tight leading-tight">
                 Hi, I’m <span className="text-primary">Ayush Prajapati</span>, a full-stack developer.
               </h1>
             </div>
 
             <p className="text-base md:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              I build web apps with React, TypeScript, Node.js and PostgreSQL, and I’ve added AI features like chat and recommendations to real products. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
+              I build web apps with React, TypeScript, Node.js and PostgreSQL, and AI features such as chat, document Q&A and recommendations in personal projects and an internship. I have an MSc in Computational Sciences from Laurentian University and four developer roles and internships behind me.
             </p>
 
             <div className="flex flex-wrap gap-2.5 justify-center lg:justify-start">
@@ -147,13 +147,15 @@ const HeroSection = () => {
             </div>
 
             <div className="flex flex-wrap gap-4 justify-center lg:justify-start">
-              <button
+              <a
+                href="/Ayush_Prajapati_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 font-semibold rounded-[1.5rem] bg-primary text-primary-foreground hover:opacity-95 shadow-md shadow-primary/10 transition-all duration-300 hover:-translate-y-0.5 active:scale-98"
-                onClick={() => window.open("https://drive.google.com/file/d/1i6_JBFZ_88ySxzlcGXtMURVXuWfbHv_k/view?usp=sharing", "_blank")}
               >
                 View Resume
                 <ArrowUpRight className="w-4 h-4" />
-              </button>
+              </a>
 
               <div className="flex items-center gap-4">
                 <a href="https://github.com/ayushp2563" target="_blank" rel="noopener noreferrer"

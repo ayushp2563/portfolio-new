@@ -1,6 +1,6 @@
 # Ayush Prajapati - Personal Portfolio
 
-Welcome to the repository of my personal portfolio website. Visit the live site at [prajapatiayush.vercel.app](https://prajapatiayush.vercel.app).
+Welcome to the repository of my personal portfolio website. Visit the live site at [prajapatiayush.in](https://prajapatiayush.in).
 
 ## Overview
 
@@ -17,7 +17,7 @@ This portfolio showcases my skills, projects, and professional experience as a d
 ## Tech Stack
 
 This portfolio is built using:
-- Frontend: React.js, Next.js
+- Frontend: React (Vite)
 - Styling: Tailwind CSS
 - Deployment: Vercel
 
@@ -39,12 +39,12 @@ npm install
 npm run dev
 ```
 
-The site will be available at `localhost:3000`.
+The site will be available at `localhost:5173`.
 
 ## Contact
 
 Feel free to reach out to me through:
-- Email: [ayushprajapati2563@gmail.com]
+- Email: ayushprajapati2563@gmail.com
 - LinkedIn: [https://www.linkedin.com/in/ayush-p-prajapati/]
 - GitHub: [https://github.com/ayushp2563]
 
