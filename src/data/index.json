@@ -31,7 +31,7 @@
       "id": "1",
       "src": "./img/canadaprmodel.png",
       "title": "Canada PR Chatbot",
-      "description": "A chat app that answers questions about Canadian immigration. React (Vite) frontend, a TypeScript/Express API, and PostgreSQL through Prisma, using Llama models hosted on Groq. It has Zod request validation, retries with exponential backoff, a health endpoint and Vitest tests for the parsers, and it runs locally with Docker Compose.",
+      "description": "A chat app that answers questions about Canadian immigration. React (Vite) frontend, a TypeScript/Express API, and PostgreSQL through Prisma, using Llama models hosted on Groq, with an implemented Mistral fallback and retrieval over ingested IRCC announcements in ChromaDB. It has Zod request validation, retries with exponential backoff, a health endpoint and Vitest tests for the parsers, and it runs locally with Docker Compose.",
       "githubUrl": "https://github.com/ayushp2563/canadapr",
       "tags": ["React (Vite)", "TypeScript", "Express", "PostgreSQL", "Prisma", "Groq (Llama)", "Zod", "Vitest", "Docker Compose"],
       "category": "AI & Agents"
